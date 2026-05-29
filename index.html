@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COMMAND</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="mark">17</div>
+        <div>
+          <h1>COMMAND</h1>
+          <p>Master Yourself. Build Your Future.</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <span class="eyebrow">Daily Command</span>
+        <h2 id="daily-title">Fear is information, not instruction.</h2>
+        <p id="daily-copy">Respect what is real. Question what is imagined. Take the next small step with clarity.</p>
+        <button id="new-command">New Command</button>
+      </div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="home">Home</button>
+      <button class="tab" data-tab="path">Path</button>
+      <button class="tab" data-tab="flow">Flow</button>
+      <button class="tab" data-tab="fear">Fear</button>
+      <button class="tab" data-tab="reflect">Reflect</button>
+      <button class="tab" data-tab="progress">Progress</button>
+    </nav>
+
+    <main>
+      <section id="home" class="panel active">
+        <h2>One small victory at a time.</h2>
+        <p>COMMAND is a daily operating system for self-mastery and the pursuit of flow state.</p>
+        <div class="grid">
+          <article><h3>Insight</h3><p>See the pattern clearly.</p></article>
+          <article><h3>Reflection</h3><p>Turn attention inward.</p></article>
+          <article><h3>Action</h3><p>Earn one small victory.</p></article>
+        </div>
+        <div class="principle">Earned. Never purchased. Chosen. Not won.</div>
+      </section>
+
+      <section id="path" class="panel">
+        <h2>The COMMAND Path</h2>
+        <p>Each level goes deeper. The app does not preach. It guides self-discovery.</p>
+        <div class="levels" id="levels"></div>
+      </section>
+
+      <section id="flow" class="panel">
+        <h2>Flow Training</h2>
+        <p>Meditation is mental training: notice, release, return.</p>
+        <div class="cards">
+          <article><h3>Flow Reset</h3><p>Calm the nervous system and return to center.</p></article>
+          <article><h3>Focus Flow</h3><p>Prepare the mind for clear work and deep performance.</p></article>
+          <article><h3>Leadership Flow</h3><p>Respond with intention instead of emotion.</p></article>
+          <article><h3>Recovery Flow</h3><p>Restore energy before pressure turns into reaction.</p></article>
+        </div>
+        <button id="start-breath">Start 60 Second Reset</button>
+        <div id="breath-box" class="breath hidden">Breathe in. Hold. Release. Return.</div>
+      </section>
+
+      <section id="fear" class="panel">
+        <h2>Understand Fear</h2>
+        <p>Fear can protect growth or prevent it. Learn which voice is speaking.</p>
+        <div class="cards">
+          <article><h3>Rational Fear</h3><p>Evidence-based. Respect it. Prepare. Act.</p></article>
+          <article><h3>False Fear</h3><p>Story-based. Question it. Test it. Move forward.</p></article>
+          <article><h3>Borrowed Fear</h3><p>Imported from politics, entertainment, comparison, and social validation. Release what is not yours.</p></article>
+        </div>
+        <div class="filter">
+          <h3>Fear Filter</h3>
+          <ol>
+            <li>Is this real, or assumed?</li>
+            <li>Is this mine, or borrowed?</li>
+            <li>Can I influence it?</li>
+            <li>What is the next small step?</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="reflect" class="panel">
+        <h2>Reflect</h2>
+        <p>Better questions create better choices.</p>
+        <div id="prompt-card" class="prompt-card"></div>
+        <textarea id="journal" placeholder="Write your reflection here..."></textarea>
+        <button id="save-reflection">Save Reflection</button>
+      </section>
+
+      <section id="progress" class="panel">
+        <h2>Progress</h2>
+        <p>Confidence is earned evidence.</p>
+        <div class="stats">
+          <div><strong id="commands-count">0</strong><span>Commands viewed</span></div>
+          <div><strong id="reflections-count">0</strong><span>Reflections saved</span></div>
+          <div><strong id="victories-count">0</strong><span>Small victories</span></div>
+        </div>
+        <button id="add-victory">Record Small Victory</button>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
